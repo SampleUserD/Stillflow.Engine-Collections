@@ -1,0 +1,43 @@
+{
+  "name": "@stillflow/collection",
+  "version": "0.1.0",
+  "description": "High-performance Packed Memory Array (PMA), Order-Statistics Fenwick Tree, and double-buffered Flushable collections",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "packed-memory-array",
+    "fenwick-tree",
+    "order-statistics",
+    "data-structures",
+    "zero-allocation",
+    "stillflow",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@typescript/typescript6": "^6.0.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-dts": "^5.1.2",
+    "vitest": "^5.1.2"
+  }
+}
